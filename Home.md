@@ -27,7 +27,12 @@ Please try different resolutions to make sure your strings fit well and don't ge
 
 
 
+***
+
+The following section is only relevant for those with Transifex maintainer access.
+
 ## Exporting Teeworlds strings to Transifex (C++/.json → .pot)
+
 You need to run the `convert_l10n.py` script located here: https://github.com/teeworlds/teeworlds/blob/master/scripts/convert_l10n.py, using Python3 and polib as mentioned above.
 
 Run the script in the `scripts` folder, it will recursively scan for `Localize(...)` in the Teeworlds code located in the parent folder and generate a `base.pot` file, to be loaded into Transifex.
