@@ -14,7 +14,6 @@ You will receive a .po file.
 
 This will yield you the JSON file you're looking for, to be put in `<teeworlds folder>/data/languages`.
 
-_Optionally: if the .json file is meant to be committed to git, run the script `normalize_l10n.py` first, from the same folder._
 
 ## Testing translations in Teeworlds
 Translations are located in your Teeworlds folder in `<teeworlds folder>/data/languages`, as JSON files. In order to test your new Transifex translation, you need to:
