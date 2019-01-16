@@ -1,5 +1,8 @@
 teeworlds-translation is a submodule of teeworlds.
 
+## Contributing translations on Transifex
+Please read heinrich5991's instructions at https://www.teeworlds.com/forum/viewtopic.php?id=10929
+
 ## Importing Transifex translations (.po → .json)
 
 1. Download your strings from [Transifex](https://www.transifex.com/teeworlds/teeworlds)  
