@@ -42,4 +42,4 @@ Run the script in the `scripts` folder, it will recursively scan for `Localize(.
 ### Troubleshooting
 If you get `cannot find file or directory: base.pot` errors, you may need to replace some relative paths in the script by absolute paths on Linux.
 
-If you get any errors within `write_languagefile(outputfilename, l10n_src, old_l10n_data)`, you may comment the call out and still output a `base.pot`.
+If you get any errors within `write_languagefile(outputfilename, l10n_src, old_l10n_data)`, you may comment the call out and still output a `base.pot`. 
